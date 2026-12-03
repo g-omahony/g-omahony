@@ -61,5 +61,5 @@ Here are some ideas to get you started:
 </div>
 
 <p align="center">
-  <img width="560" height="400" src="https://streak-stats.demolab.com/?user=g-omahony&theme=tokyonight">
+  <img width="560" height="400" src="https://gitshine.com/card/g-omahony?theme=tokyonight">
 </p>
