@@ -63,3 +63,6 @@ Here are some ideas to get you started:
 <p align="center">
   <img width="530" height="200" src="https://gitshine.com/card/g-omahony?theme=tokyonight">
 </p>
+<p align="center">
+  <img width="420" height="180" src="https://gitshine.com/card/g-omahony?layout=week&theme=tokyonight">
+</p>
